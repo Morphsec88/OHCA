@@ -2,8 +2,7 @@
 
 <img width="5320" height="2224" alt="OHCA (2)" src="https://github.com/user-attachments/assets/1da2c98d-55da-4227-9939-5d62206bce4f" />
 
-
-
+[![OHCA videó](https://youtube.com)](https://www.youtube.com/shorts/EOuHI4Tndfk)
 
 # Optofluidic Hydrodynamic Computing Architecture (OHCA)
 
