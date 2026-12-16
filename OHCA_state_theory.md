@@ -90,4 +90,4 @@ The complete ecosystem consists of two parallel, interconnected developments des
 
 ### Theoretical Foundation Disclaimer
 *   **Projections and Estimations:** As the physical v2.0 sapphire-impact prototype is currently undergoing structural refinement and testing, the performance metrics and capacities stated above represent theoretical upper bounds derived from mathematical modeling.
-*   **Mathematical Context:** All scaling figures ($2\text{ MB} \leftrightarrow 9\text{ PB}$ and $4^{1,000,000}$ state combinations) are calculated and extrapolated from the underlying proprietary C.III.N.H.C recursive mathematical structures and OHCA's multi-dimensional wave-modulation capabilities.
+
