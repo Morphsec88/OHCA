@@ -2,7 +2,8 @@
 
 <img width="5320" height="2224" alt="OHCA (2)" src="https://github.com/user-attachments/assets/1da2c98d-55da-4227-9939-5d62206bce4f" />
 
-[![OHCA videó](https://youtube.com)](https://www.youtube.com/shorts/EOuHI4Tndfk)
+<img width="667" height="375" alt="image" src="https://github.com/user-attachments/assets/0201bfa6-3de5-42b6-b093-8438cf3a6ffe" />
+
 
 # Optofluidic Hydrodynamic Computing Architecture (OHCA)
 A non-silicon, analog-photonic computing architecture that utilizes continuous, high-velocity fluidic micro-jets impacting synthetic sapphire targets inside a low-pressure, vacuum-evacuated core. The system harnesses sustained radial shockwave-material interactions, continuous optical wave multiplication, and localized non-linear optical effects to execute uninterrupted, massively parallel matrix and logic operations at optical speeds without solid-state semiconductors.
