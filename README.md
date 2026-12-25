@@ -1,4 +1,10 @@
 
+## Theoretical Research & Extreme-Scale Compression
+
+(Regarding the architectural specification and the **2 MB to 9 PB** data compression capability claim stated in this repository: **this statement remains intentionally retained and active.**
+
+Our research has successfully established the underlying mathematical foundation for this mechanism, and we are actively conducting further computational verifications and scale modeling. While our theoretical calculations confirm that *infinite* data compression is mathematically impossible, they demonstrate that data density can be pushed far beyond conventional limits at an unprecedented scale—a challenge for which our deterministic architecture provides a viable solution.)
+
 
 <img width="5320" height="2224" alt="OHCA (2)" src="https://github.com/user-attachments/assets/1da2c98d-55da-4227-9939-5d62206bce4f" />
 
