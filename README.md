@@ -1,4 +1,6 @@
 
+> **Author's Note (Conceptual Exploration & Work in Progress):**  
+> This repository documents an early-stage conceptual hardware architecture born from combining my mechanical/machine-tool background with my growing interest in computing and optics. As my knowledge in fluid dynamics and photonics deepens, I am actively discovering fundamental physical bottlenecks in the current design (such as cavitation, optical scattering, and fluidic response limits). Rather than abandoning the concept, I am keeping this open as a living engineering notebook to iterate on and refine the architecture in the future.
 
 
 <img width="5320" height="2224" alt="OHCA (2)" src="https://github.com/user-attachments/assets/1da2c98d-55da-4227-9939-5d62206bce4f" />
